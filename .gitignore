@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+runs/
+datasets/raw/
+datasets/processed/
+datasets/test_images/
+*.pt
+*.onnx
+*.engine
+.vscode/
+.idea/
