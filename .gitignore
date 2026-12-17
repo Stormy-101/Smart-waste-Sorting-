@@ -4,12 +4,33 @@ __pycache__/
 .env
 .env.*
 !.env.example
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
 runs/
 datasets/raw/
 datasets/processed/
-datasets/test_images/
+datasets/test_images/*
+!datasets/test_images/.gitkeep
 *.pt
 *.onnx
 *.engine
+models/*
+!models/.gitkeep
 .vscode/
 .idea/
+# Dataset archives and data files
+datasets/*.zip
+datasets/*.7z
+datasets/*.rar
+datasets/*.tar
+datasets/*.gz
+
+# Training outputs and checkpoints
+runs/
+*.pt
+*.onnx
+*.engine

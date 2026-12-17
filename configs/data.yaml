@@ -1,0 +1,18 @@
+# Canonical dataset config (tracked). Class order MUST match the label
+# files in the Roboflow export and src/smart_waste_sorter/bins.py.
+# Get the dataset from https://universe.roboflow.com/mcl2/general-waste-data/dataset/4
+# and unzip it to datasets/raw/general-waste/ (git-ignored).
+path: ../datasets/raw/general-waste
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 32
+names: ['BIODEGRADABLE', 'CARDBOARD', 'CLOTH', 'GLASS', 'GLASS bottle', 'GLASS bowl', 'GLASS broken', 'GLASS cap', 'GLASS jar', 'GLASS plate', 'GLASS water', 'METAL', 'METAL Jar', 'METAL cane', 'METAL cap', 'METAL knife', 'METAL paper', 'METAL plate', 'METAL scissor', 'METAL sheet', 'METAL spoon', 'PAPER', 'PAPER cup', 'PLASTIC', 'PLASTIC bag', 'PLASTIC bottle', 'PLASTIC can', 'PLASTIC cane', 'PLASTIC cap', 'PLASTIC cup', 'PLASTIC plate', 'PLASTIC wrapper']
+
+roboflow:
+  workspace: mcl2
+  project: general-waste-data
+  version: 4
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mcl2/general-waste-data/dataset/4

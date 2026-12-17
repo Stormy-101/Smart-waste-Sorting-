@@ -1,40 +1,15 @@
+"""Detect waste in an image and print the sorting-bin decision.
 
-from ultralytics import YOLO
+Usage:
+    python detect.py [image] [--model PATH] [--conf 0.25] [--save] [--json FILE]
+"""
+
+import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-def main():
-    model = YOLO("yolo11n.pt")
-
-    image_path = Path("datasets/test_images/waste.jpg")
-
-    if not image_path.exists():
-        print(f"Image not found: {image_path}")
-        print("Place a test image named waste.jpg in datasets/test_images/")
-        return
-
-    results = model.predict(
-        source=str(image_path),
-        conf=0.25,
-        save=True
-    )
-
-    for result in results:
-        print("\nDETECTION RESULTS")
-        print("-" * 40)
-
-        for box in result.boxes:
-            class_id = int(box.cls[0])
-            confidence = float(box.conf[0])
-            class_name = model.names[class_id]
-
-            print(
-                f"Object: {class_name} | "
-                f"Confidence: {confidence:.2%}"
-            )
-
-    print("\nDetection completed. Check the runs/detect folder.")
-
+from smart_waste_sorter.cli import main
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main(["detect", *sys.argv[1:]]))

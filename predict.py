@@ -1,25 +1,17 @@
+"""Environment/model check (``doctor``), or detect if an image is given.
 
-from ultralytics import YOLO
-import torch
+Usage:
+    python predict.py            # doctor: versions + model classes
+    python predict.py image.jpg  # same as detect.py
+"""
 
+import sys
+from pathlib import Path
 
-def main():
-    print("SMART WASTE SORTER")
-    print("-" * 40)
+sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-    print(f"PyTorch: {torch.__version__}")
-    print(f"CUDA available: {torch.cuda.is_available()}")
-
-    # Load a small pretrained YOLO model.
-    model = YOLO("yolo11n.pt")
-
-    print("\nModel loaded successfully!")
-    print("Model classes:", len(model.names))
-
-    print("\nAvailable pretrained classes:")
-    for class_id, class_name in model.names.items():
-        print(f"{class_id}: {class_name}")
-
+from smart_waste_sorter.cli import main
 
 if __name__ == "__main__":
-    main()
+    argv = sys.argv[1:]
+    raise SystemExit(main(argv if argv else ["doctor"]))
