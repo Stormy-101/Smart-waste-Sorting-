@@ -8,3 +8,12 @@ REFERENCE IMAGES FOR THE SMART WASTE SORTING ROBOTS
   <img src="https://raw.githubusercontent.com/Stormy-101/Smart-waste-Sorting-/0dd023a3649245294ec11b847e226930dc259294/Solar-Powered%20Robot%20Design.jpeg" width="220" />
   <img src="https://raw.githubusercontent.com/Stormy-101/Smart-waste-Sorting-/719b9e3e6ed6eeaa3e3a6f94c0794cad63162613/download%20%283%29.jpeg" width="500" />
 </p>
+
+The robot should be capable of:
+1. Moving across rough terrain, grass, soil, and uneven surfaces.
+2. Detecting litter using AI and computer vision.
+3. Identifying different types of waste.
+4. Picking up plastic bottles, cans, papers, and other litter.
+5. Placing collected waste into an onboard storage bin.
+6. Navigating autonomously while avoiding people, animals, and obstacles.
+7. Returning to a designated collection point when its bin is full or battery is low.
