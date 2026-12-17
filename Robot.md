@@ -9,7 +9,7 @@ REFERENCE IMAGES FOR THE SMART WASTE SORTING ROBOTS
   <img src="https://raw.githubusercontent.com/Stormy-101/Smart-waste-Sorting-/719b9e3e6ed6eeaa3e3a6f94c0794cad63162613/download%20%283%29.jpeg" width="500" />
 </p>
 
-The robot should be capable of:
+THE ROBOT SHOULD BE CAPABLE OF:
 1. Moving across rough terrain, grass, soil, and uneven surfaces.
 2. Detecting litter using AI and computer vision.
 3. Identifying different types of waste.
