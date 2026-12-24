@@ -19,4 +19,5 @@ THE ROBOT SHOULD BE CAPABLE OF:
 7. Returning to a designated collection point when its bin is full or battery is low.
 
 MORE ROBOT FUNCTIONALITY
+
 The robot also has two rear vacuums that suck dust particles as they sweep their path.
