@@ -32,3 +32,10 @@ Filter	Protects the blower
 Important: Don't power the blower directly from an Arduino pin or assume your rectangular 9V battery can supply enough current. Select the power supply based on the blower's voltage and current rating. Use a suitable driver, common ground and appropriate protection.
 
 The Arduino can activate the blower when the robot starts collecting waste.
+
+The first prototype will have:
+- Two DC motors for movement.
+- An ultrasonic sensor for obstacle detection.
+- A servo motor for controlling the collection arm.
+- An Arduino Uno R3 as the controller.
+- An H-bridge motor driver.
