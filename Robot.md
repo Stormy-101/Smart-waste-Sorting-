@@ -21,3 +21,14 @@ THE ROBOT SHOULD BE CAPABLE OF:
 MORE ROBOT FUNCTIONALITY
 
 The robot also has two rear vacuums that suck dust particles as they sweep their path.
+
+For the vacuum, I recommend:
+Component	Purpose
+5V/12V centrifugal blower	Creates suction
+Logic-level MOSFET module	Controls blower power
+Separate suitable battery/power supply	Powers the blower
+Arduino Uno	Controls when suction starts
+Filter	Protects the blower
+Important: Don't power the blower directly from an Arduino pin or assume your rectangular 9V battery can supply enough current. Select the power supply based on the blower's voltage and current rating. Use a suitable driver, common ground and appropriate protection.
+
+The Arduino can activate the blower when the robot starts collecting waste.
