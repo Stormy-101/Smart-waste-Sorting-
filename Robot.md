@@ -39,3 +39,8 @@ The first prototype will have:
 - A servo motor for controlling the collection arm.
 - An Arduino Uno R3 as the controller.
 - An H-bridge motor driver.
+
+
+
+
+![Smart Waste Sorting Project](https://github.com/Stormy-101/Smart-waste-Sorting-/blob/9e4ad991dc324bc204b6088d265a9d4be22dac06/Kimpex%20USA.jpg)
